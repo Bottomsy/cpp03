@@ -8,12 +8,12 @@ ScavTrap::ScavTrap()
     stamina = 50;
     ad = 20;
 }
-ScavTrap::ScavTrap(ScavTrap &other) : ClapTrap(other)
+ScavTrap::ScavTrap(const ScavTrap &other) : ClapTrap(other.name)
 {
     std::cout << "scavtrap copy constructor called\n";
-    //*this = other;
+    *this = other;
 }
-ScavTrap::ScavTrap(std::string newname)
+ScavTrap::ScavTrap(std::string newname) : ClapTrap(newname)
 {
     name = newname;
     hp = 100;

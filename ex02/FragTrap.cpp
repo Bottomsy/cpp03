@@ -8,10 +8,18 @@ FragTrap::FragTrap()
     stamina = 100;
     ad = 30;
 }
-FragTrap::FragTrap(FragTrap &other) : ClapTrap(other)
+FragTrap::FragTrap(std::string newname) : ClapTrap(newname)
+{
+    name = newname;
+    hp = 100;
+    stamina = 100;
+    ad = 30;
+}
+
+FragTrap::FragTrap(const FragTrap &other) : ClapTrap(other.name)
 {
     std::cout << "fragtrap copy constructor called\n";
-    //*this = other;
+    *this = other;
 }
 
 void FragTrap::highFivesGuys()

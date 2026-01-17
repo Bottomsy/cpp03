@@ -7,7 +7,7 @@ class ScavTrap : public ClapTrap
 {
     public :
     ScavTrap();
-    ScavTrap(ScavTrap &other);
+    ScavTrap(const ScavTrap &other);
     ScavTrap(std::string newname);
     ~ScavTrap();
     ScavTrap &operator=(const ScavTrap &other);

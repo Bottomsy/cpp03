@@ -8,7 +8,7 @@ ClapTrap::ClapTrap()
     ad = 0;
     stamina = 10;
 }
-ClapTrap::ClapTrap(ClapTrap &other)
+ClapTrap::ClapTrap(const ClapTrap &other)
 {
     std::cout << "copy constructor called\n";
     *this = other;

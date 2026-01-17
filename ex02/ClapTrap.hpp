@@ -13,7 +13,7 @@ class ClapTrap
 
     public :
     ClapTrap();
-    ClapTrap(ClapTrap &other);
+    ClapTrap(const ClapTrap &other);
     ClapTrap(std::string name);
 	ClapTrap &operator=(const ClapTrap &other);
     ~ClapTrap();
